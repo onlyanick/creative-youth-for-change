@@ -127,7 +127,8 @@ fieldset {
   margin-top: 50px;
 }
 
-fieldset, .text-input {
+fieldset,
+.text-input {
   padding: 10px;
   border-radius: 10px;
 }
@@ -231,5 +232,11 @@ fieldset, .text-input {
   .hero {
     text-align: center;
     padding: 30px 0;
+  }
+
+  /* === HOMEPAGE === */
+  textarea {
+    width: 100%;
+    max-width: 100%;
   }
 }
