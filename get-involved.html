@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us - Creative Youth for Change</title>
+    <title>Get Involved - Creative Youth for Change</title>
     <link rel="stylesheet" href="/CSS/main.css" />
     <link rel="icon" type="image/png" href="/0images/CYC-logo2.png" />
     <script src="/main.js" defer></script>
@@ -14,7 +14,7 @@
       <h1 data-i18n="getInvolved">Get involved</h1>
     </header>
     <main id="content" tabindex="-1">
-      <p class="paragraph">
+      <p class="paragraph" data-i18n="getInvolvedPage.intro">
         Creative Youth for Change (CYC) is a youth-led organisation working to
         empower young people through education, advocating for human rights and
         gender equality while also actively promoting the UN SDG's! Our projects
@@ -28,7 +28,9 @@
 
       <form action="XXXXXXX" method="POST" class="paragraph">
         <fieldset>
-          <legend>How would you like to get involved? *</legend>
+          <legend data-i18n="getInvolvedPage.involvementLegend">
+            How would you like to get involved? *
+          </legend>
           <p>
             <input
               type="radio"
@@ -37,7 +39,9 @@
               value="Volunteer"
               required
             />
-            <label for="involvement-volunteer"
+            <label
+              for="involvement-volunteer"
+              data-i18n="getInvolvedPage.involvementVolunteer"
               >I want to volunteer as an individual</label
             >
           </p>
@@ -49,14 +53,18 @@
               value="Partner as an institution"
               required
             />
-            <label for="involvement-partner"
+            <label
+              for="involvement-partner"
+              data-i18n="getInvolvedPage.involvementPartner"
               >I want to partner with CYC as an institution</label
             >
           </p>
         </fieldset>
 
         <p>
-          <label for="full-name">Full Name *</label><br />
+          <label for="full-name" data-i18n="getInvolvedPage.fullName"
+            >Full Name *</label
+          ><br />
           <input
             type="text"
             id="full-name"
@@ -67,7 +75,7 @@
         </p>
 
         <p>
-          <label for="age">Age *</label><br />
+          <label for="age" data-i18n="getInvolvedPage.age">Age *</label><br />
           <input
             type="number"
             id="age"
@@ -79,8 +87,10 @@
         </p>
 
         <p>
-          <label for="whatsapp">WhatsApp Number *</label><br />
-          <small
+          <label for="whatsapp" data-i18n="getInvolvedPage.whatsapp"
+            >WhatsApp Number *</label
+          ><br />
+          <small data-i18n="getInvolvedPage.whatsappHelp"
             >Please provide an active WhatsApp number through which our team can
             contact you.</small
           ><br />
@@ -95,11 +105,15 @@
         </p>
 
         <fieldset>
-          <legend>
+          <legend data-i18n="getInvolvedPage.institutionLegend">
             Institution details (only if you are partnering as an institution)
           </legend>
           <p>
-            <label for="institution-name">Institution name</label><br />
+            <label
+              for="institution-name"
+              data-i18n="getInvolvedPage.institutionName"
+              >Institution name</label
+            ><br />
             <input
               type="text"
               id="institution-name"
@@ -108,7 +122,10 @@
             />
           </p>
           <p>
-            <label for="institution-role">Your role at the institution</label
+            <label
+              for="institution-role"
+              data-i18n="getInvolvedPage.institutionRole"
+              >Your role at the institution</label
             ><br />
             <input
               type="text"
@@ -120,7 +137,9 @@
         </fieldset>
 
         <fieldset>
-          <legend>What are your areas of speciality? *</legend>
+          <legend data-i18n="getInvolvedPage.specialitiesLegend">
+            What are your areas of speciality? *
+          </legend>
           <p>
             <input
               type="checkbox"
@@ -128,7 +147,11 @@
               name="specialities"
               value="Programming"
             />
-            <label for="spec-programming">Programming</label>
+            <label
+              for="spec-programming"
+              data-i18n="getInvolvedPage.specProgramming"
+              >Programming</label
+            >
           </p>
           <p>
             <input
@@ -137,7 +160,9 @@
               name="specialities"
               value="Graphic Design"
             />
-            <label for="spec-graphic">Graphic Design</label>
+            <label for="spec-graphic" data-i18n="getInvolvedPage.specGraphic"
+              >Graphic Design</label
+            >
           </p>
           <p>
             <input
@@ -146,7 +171,9 @@
               name="specialities"
               value="Content Writing"
             />
-            <label for="spec-content">Content Writing</label>
+            <label for="spec-content" data-i18n="getInvolvedPage.specContent"
+              >Content Writing</label
+            >
           </p>
           <p>
             <input
@@ -155,7 +182,9 @@
               name="specialities"
               value="Social Media & Communications"
             />
-            <label for="spec-social">Social Media &amp; Communications</label>
+            <label for="spec-social" data-i18n="getInvolvedPage.specSocial"
+              >Social Media &amp; Communications</label
+            >
           </p>
           <p>
             <input
@@ -164,7 +193,9 @@
               name="specialities"
               value="Research"
             />
-            <label for="spec-research">Research</label>
+            <label for="spec-research" data-i18n="getInvolvedPage.specResearch"
+              >Research</label
+            >
           </p>
           <p>
             <input
@@ -173,7 +204,9 @@
               name="specialities"
               value="Project Management"
             />
-            <label for="spec-pm">Project Management</label>
+            <label for="spec-pm" data-i18n="getInvolvedPage.specPm"
+              >Project Management</label
+            >
           </p>
           <p>
             <input
@@ -182,7 +215,9 @@
               name="specialities"
               value="Teaching/Education"
             />
-            <label for="spec-teaching">Teaching/Education</label>
+            <label for="spec-teaching" data-i18n="getInvolvedPage.specTeaching"
+              >Teaching/Education</label
+            >
           </p>
           <p>
             <input
@@ -191,7 +226,9 @@
               name="specialities"
               value="Video Editing"
             />
-            <label for="spec-video">Video Editing</label>
+            <label for="spec-video" data-i18n="getInvolvedPage.specVideo"
+              >Video Editing</label
+            >
           </p>
           <p>
             <input
@@ -200,12 +237,16 @@
               name="specialities"
               value="Other"
             />
-            <label for="spec-other">Other (please specify below)</label>
+            <label for="spec-other" data-i18n="getInvolvedPage.specOther"
+              >Other (please specify below)</label
+            >
           </p>
         </fieldset>
 
         <p>
-          <label for="skills">Specify your skills</label><br />
+          <label for="skills" data-i18n="getInvolvedPage.skills"
+            >Specify your skills</label
+          ><br />
           <textarea
             id="skills"
             name="skills"
@@ -216,10 +257,10 @@
         </p>
 
         <fieldset>
-          <legend>
+          <legend data-i18n="getInvolvedPage.volunteeredLegend">
             Have you volunteered with any organisations or projects before? *
           </legend>
-          <small
+          <small data-i18n="getInvolvedPage.volunteeredHelp"
             >All kinds of volunteers, experienced or not, are welcome!</small
           >
           <p>
@@ -230,7 +271,9 @@
               value="Yes"
               required
             />
-            <label for="volunteered-yes">Yes</label>
+            <label for="volunteered-yes" data-i18n="getInvolvedPage.yes"
+              >Yes</label
+            >
           </p>
           <p>
             <input
@@ -240,12 +283,12 @@
               value="No"
               required
             />
-            <label for="volunteered-no">No</label>
+            <label for="volunteered-no" data-i18n="getInvolvedPage.no">No</label>
           </p>
         </fieldset>
 
         <p>
-          <label for="why-join"
+          <label for="why-join" data-i18n="getInvolvedPage.whyJoin"
             >Why would you like to join CYC and what could you hope to
             contribute? *</label
           ><br />
@@ -260,7 +303,9 @@
         </p>
 
         <fieldset>
-          <legend>How much time can you dedicate to CYC? *</legend>
+          <legend data-i18n="getInvolvedPage.timeLegend">
+            How much time can you dedicate to CYC? *
+          </legend>
           <p>
             <input
               type="radio"
@@ -269,7 +314,9 @@
               value="1–2 hours per week"
               required
             />
-            <label for="time-1-2">1–2 hours per week</label>
+            <label for="time-1-2" data-i18n="getInvolvedPage.time1to2"
+              >1–2 hours per week</label
+            >
           </p>
           <p>
             <input
@@ -279,7 +326,9 @@
               value="3–5 hours per week"
               required
             />
-            <label for="time-3-5">3–5 hours per week</label>
+            <label for="time-3-5" data-i18n="getInvolvedPage.time3to5"
+              >3–5 hours per week</label
+            >
           </p>
           <p>
             <input
@@ -289,7 +338,9 @@
               value="5+ hours per week"
               required
             />
-            <label for="time-5-plus">5+ hours per week</label>
+            <label for="time-5-plus" data-i18n="getInvolvedPage.time5plus"
+              >5+ hours per week</label
+            >
           </p>
           <p>
             <input
@@ -299,12 +350,14 @@
               value="Depends on the project"
               required
             />
-            <label for="time-depends">Depends on the project</label>
+            <label for="time-depends" data-i18n="getInvolvedPage.timeDepends"
+              >Depends on the project</label
+            >
           </p>
         </fieldset>
 
         <p>
-          <label for="anything-else"
+          <label for="anything-else" data-i18n="getInvolvedPage.anythingElse"
             >Is there anything else you would like us to know?</label
           ><br />
           <textarea
@@ -316,13 +369,19 @@
           ></textarea>
         </p>
 
-        <p>
+        <p data-i18n="getInvolvedPage.thanks">
           Thank you for the time you have taken to fill out this form! Our team
           will review your application and contact you regarding the next steps.
         </p>
 
         <p>
-          <button type="submit" class="get-involved-btn">Submit</button>
+          <button
+            type="submit"
+            class="get-involved-btn"
+            data-i18n="getInvolvedPage.submit"
+          >
+            Submit
+          </button>
         </p>
       </form>
     </main>
