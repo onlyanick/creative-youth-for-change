@@ -2,6 +2,7 @@
   --green: #23ad01;
   --dark-green: #103300;
   --white: #eff5f2;
+  --light-grey: #949699;
   --grey: #2b3341;
 }
 
@@ -62,7 +63,7 @@ img {
 
 .text-content p,
 .paragraph p {
-  margin-top: 30px;
+  margin: 15px 0;
 }
 
 .paragraph {

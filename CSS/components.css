@@ -6,7 +6,7 @@
   padding: 0;
 }
 
-.navbar a:not(:first-child):not(.contribute-btn):not(.enroll-btn) {
+.navbar a:not(:first-child):not(.contribute-btn):not(.get-involved-btn) {
   color: var(--dark-green);
   padding: 50px;
 }
@@ -27,7 +27,7 @@
 }
 
 .contribute-btn,
-.enroll-btn {
+.get-involved-btn {
   font-weight: 450;
   color: var(--white);
   text-align: center;
@@ -38,6 +38,7 @@
 
 .contribute-btn {
   background-color: var(--green);
+  border: var(--green) solid 2px;
 }
 
 .contribute-btn:hover {
@@ -47,11 +48,12 @@
   color: var(--green);
 }
 
-.enroll-btn {
+.get-involved-btn {
   background-color: var(--dark-green);
+  border: var(--dark-green) solid 2px;
 }
 
-.enroll-btn:hover {
+.get-involved-btn:hover {
   background-color: #ffffffff;
   text-decoration: none;
   border: var(--dark-green) solid 2px;
@@ -228,6 +230,21 @@ footer img {
   transition: transform 0.5s ease;
 }
 
+/* ====== FORM ====== */
+
+legend {
+  color: var(--dark-green);
+  font-size: 1.2em;
+}
+
+.text-input {
+  border: 1px solid var(--light-grey);
+  margin-top: 7px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+  accent-color: var(--dark-green);
+}
 
 @media (max-width: 1024px) {
   /* ====== TABLETS ====== */
@@ -239,7 +256,7 @@ footer img {
   /* ====== MOBILE ====== */
 
   /* === NAVBAR === */
-  .navbar a:not(:first-child):not(.contribute-btn):not(.enroll-btn),
+  .navbar a:not(:first-child):not(.contribute-btn):not(.get-involved-btn),
   .navbar button {
     padding: 0px;
   }

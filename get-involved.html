@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Creative Youth for Change</title>
+    <link rel="stylesheet" href="/CSS/main.css" />
+    <link rel="icon" type="image/png" href="/0images/CYC-logo2.png" />
+    <script src="/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div id="navbar"></div>
+      <h1 data-i18n="getInvolved">Get involved</h1>
+    </header>
+    <main id="content" tabindex="-1">
+      <p class="paragraph">
+        Creative Youth for Change (CYC) is a youth-led organisation working to
+        empower young people through education, advocating for human rights and
+        gender equality while also actively promoting the UN SDG's! Our projects
+        focus on creating opportunities for young people to learn, contribute,
+        collaborate, and create positive change in the world around us. We are
+        currently looking for enthusiastic and committed volunteers to join our
+        team and contribute their skills to our ongoing and upcoming projects.
+        Please fill out the form below with your basic information, areas of
+        expertise, and a little about why you would like to join CYC.
+      </p>
+
+      <form action="XXXXXXX" method="POST" class="paragraph">
+        <fieldset>
+          <legend>How would you like to get involved? *</legend>
+          <p>
+            <input
+              type="radio"
+              id="involvement-volunteer"
+              name="involvement"
+              value="Volunteer"
+              required
+            />
+            <label for="involvement-volunteer"
+              >I want to volunteer as an individual</label
+            >
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="involvement-partner"
+              name="involvement"
+              value="Partner as an institution"
+              required
+            />
+            <label for="involvement-partner"
+              >I want to partner with CYC as an institution</label
+            >
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="full-name">Full Name *</label><br />
+          <input
+            type="text"
+            id="full-name"
+            name="full_name"
+            class="text-input"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="age">Age *</label><br />
+          <input
+            type="number"
+            id="age"
+            name="age"
+            min="1"
+            class="text-input"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="whatsapp">WhatsApp Number *</label><br />
+          <small
+            >Please provide an active WhatsApp number through which our team can
+            contact you.</small
+          ><br />
+          <input
+            type="tel"
+            id="whatsapp"
+            name="whatsapp"
+            class="text-input"
+            placeholder="+1 234 567 8900"
+            required
+          />
+        </p>
+
+        <fieldset>
+          <legend>
+            Institution details (only if you are partnering as an institution)
+          </legend>
+          <p>
+            <label for="institution-name">Institution name</label><br />
+            <input
+              type="text"
+              id="institution-name"
+              name="institution_name"
+              class="text-input"
+            />
+          </p>
+          <p>
+            <label for="institution-role">Your role at the institution</label
+            ><br />
+            <input
+              type="text"
+              id="institution-role"
+              name="institution_role"
+              class="text-input"
+            />
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>What are your areas of speciality? *</legend>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-programming"
+              name="specialities"
+              value="Programming"
+            />
+            <label for="spec-programming">Programming</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-graphic"
+              name="specialities"
+              value="Graphic Design"
+            />
+            <label for="spec-graphic">Graphic Design</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-content"
+              name="specialities"
+              value="Content Writing"
+            />
+            <label for="spec-content">Content Writing</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-social"
+              name="specialities"
+              value="Social Media & Communications"
+            />
+            <label for="spec-social">Social Media &amp; Communications</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-research"
+              name="specialities"
+              value="Research"
+            />
+            <label for="spec-research">Research</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-pm"
+              name="specialities"
+              value="Project Management"
+            />
+            <label for="spec-pm">Project Management</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-teaching"
+              name="specialities"
+              value="Teaching/Education"
+            />
+            <label for="spec-teaching">Teaching/Education</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-video"
+              name="specialities"
+              value="Video Editing"
+            />
+            <label for="spec-video">Video Editing</label>
+          </p>
+          <p>
+            <input
+              type="checkbox"
+              id="spec-other"
+              name="specialities"
+              value="Other"
+            />
+            <label for="spec-other">Other (please specify below)</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="skills">Specify your skills</label><br />
+          <textarea
+            id="skills"
+            name="skills"
+            rows="4"
+            cols="50"
+            class="text-input"
+          ></textarea>
+        </p>
+
+        <fieldset>
+          <legend>
+            Have you volunteered with any organisations or projects before? *
+          </legend>
+          <small
+            >All kinds of volunteers, experienced or not, are welcome!</small
+          >
+          <p>
+            <input
+              type="radio"
+              id="volunteered-yes"
+              name="volunteered_before"
+              value="Yes"
+              required
+            />
+            <label for="volunteered-yes">Yes</label>
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="volunteered-no"
+              name="volunteered_before"
+              value="No"
+              required
+            />
+            <label for="volunteered-no">No</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="why-join"
+            >Why would you like to join CYC and what could you hope to
+            contribute? *</label
+          ><br />
+          <textarea
+            id="why-join"
+            name="why_join"
+            rows="6"
+            cols="50"
+            class="text-input"
+            required
+          ></textarea>
+        </p>
+
+        <fieldset>
+          <legend>How much time can you dedicate to CYC? *</legend>
+          <p>
+            <input
+              type="radio"
+              id="time-1-2"
+              name="time_commitment"
+              value="1–2 hours per week"
+              required
+            />
+            <label for="time-1-2">1–2 hours per week</label>
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="time-3-5"
+              name="time_commitment"
+              value="3–5 hours per week"
+              required
+            />
+            <label for="time-3-5">3–5 hours per week</label>
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="time-5-plus"
+              name="time_commitment"
+              value="5+ hours per week"
+              required
+            />
+            <label for="time-5-plus">5+ hours per week</label>
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="time-depends"
+              name="time_commitment"
+              value="Depends on the project"
+              required
+            />
+            <label for="time-depends">Depends on the project</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="anything-else"
+            >Is there anything else you would like us to know?</label
+          ><br />
+          <textarea
+            id="anything-else"
+            name="anything_else"
+            rows="4"
+            cols="50"
+            class="text-input"
+          ></textarea>
+        </p>
+
+        <p>
+          Thank you for the time you have taken to fill out this form! Our team
+          will review your application and contact you regarding the next steps.
+        </p>
+
+        <p>
+          <button type="submit" class="get-involved-btn">Submit</button>
+        </p>
+      </form>
+    </main>
+    <footer id="footer"></footer>
+  </body>
+</html>
