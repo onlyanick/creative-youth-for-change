@@ -26,7 +26,7 @@
         expertise, and a little about why you would like to join CYC.
       </p>
 
-      <form action="XXXXXXX" method="POST" class="paragraph">
+      <form action="https://formspree.io/f/mbgdnqeg" method="POST" class="paragraph">
         <fieldset>
           <legend data-i18n="getInvolvedPage.involvementLegend">
             How would you like to get involved? *
@@ -57,6 +57,54 @@
               for="involvement-partner"
               data-i18n="getInvolvedPage.involvementPartner"
               >I want to partner with CYC as an institution</label
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            Which project would you like to participate in?
+          </legend>
+          <p>
+            <input
+              type="radio"
+              id="project-eaar"
+              name="project"
+              value="Education as a Right"
+              required
+            />
+            <label
+              for="project-eaar"
+              data-i18n="projectsPage.educationAsARight.title"
+              >Education as a Right</label
+            >
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="project-eaar"
+              name="project"
+              value="She Leads"
+              required
+            />
+            <label
+              for="project-she-leads"
+              data-i18n="projectsPage.sheLeads.title"
+              >She Leads</label
+            >
+          </p>
+          <p>
+            <input
+              type="radio"
+              id="project-she-leads"
+              name="project"
+              value="Humanity Matters"
+              required
+            />
+            <label
+              for="project-eaar"
+              data-i18n="projectsPage.humanityMatters.title"
+              >Humanity Matters</label
             >
           </p>
         </fieldset>
@@ -283,7 +331,9 @@
               value="No"
               required
             />
-            <label for="volunteered-no" data-i18n="getInvolvedPage.no">No</label>
+            <label for="volunteered-no" data-i18n="getInvolvedPage.no"
+              >No</label
+            >
           </p>
         </fieldset>
 
