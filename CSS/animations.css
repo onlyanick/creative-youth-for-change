@@ -1,0 +1,152 @@
+/* ============================================================
+   ANIMATIONS
+   - Hero entrance (pure CSS)
+   - Scroll reveal (classes added by /animations.js)
+   - Hover polish for buttons, cards, tags
+   ============================================================ */
+
+/* === HERO ENTRANCE === */
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero h1,
+.hero p,
+.hero a {
+  animation: hero-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.hero h1 {
+  animation-delay: 0.1s;
+}
+
+.hero p {
+  animation-delay: 0.3s;
+}
+
+.hero a:nth-of-type(1) {
+  animation-delay: 0.5s;
+}
+
+.hero a:nth-of-type(2) {
+  animation-delay: 0.62s;
+}
+
+/* Anchors are inline by default, which ignores transforms */
+.hero a {
+  display: inline-block;
+}
+
+/* === SCROLL REVEAL === */
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes reveal-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Only hide elements when JS is running (the "js" class is set in <head>) */
+.js .reveal {
+  opacity: 0;
+}
+
+/* "backwards" fill keeps the animation from locking the transform, so the
+   existing hover effects (scale on cards/projects) keep working afterwards */
+.js .reveal.is-visible {
+  opacity: 1;
+  animation: reveal-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation-delay: var(--reveal-delay, 0s);
+}
+
+.js .reveal[data-reveal="zoom"].is-visible {
+  animation-name: reveal-zoom;
+}
+
+/* === HOVER POLISH === */
+
+/* Buttons */
+.contribute-btn,
+.get-involved-btn {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.contribute-btn:hover,
+.get-involved-btn:hover {
+  transform: translateY(-3px);
+}
+
+.contribute-btn:hover {
+  box-shadow: 0 8px 18px rgba(35, 173, 1, 0.3);
+}
+
+.get-involved-btn:hover {
+  box-shadow: 0 8px 18px rgba(16, 51, 0, 0.3);
+}
+
+
+/* Country tags */
+.country {
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Impact numbers: keep digits the same width while counting */
+.impact-box h3 {
+  font-variant-numeric: tabular-nums;
+}
+
+/* === REDUCED MOTION === */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero h1,
+  .hero p,
+  .hero a {
+    animation: none;
+  }
+
+  .js .reveal {
+    opacity: 1;
+  }
+
+  .js .reveal.is-visible {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
